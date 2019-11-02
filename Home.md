@@ -6,6 +6,8 @@ Welcome to the twino wiki!
 
 [Server Options](https://github.com/mhelvacikoylu/twino/wiki/Server-Options)
 
+[HttpRequest and HttpResponse Properties](https://github.com/mhelvacikoylu/twino/wiki/HttpRequest-and-HttpResponse-Properties)
+
 ## WebSockets
 
 [Introcuding to Twino WebSocket Server](https://github.com/mhelvacikoylu/twino/wiki/Introcuding-to-Twino-WebSocket-Server)
