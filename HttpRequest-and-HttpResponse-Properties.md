@@ -37,4 +37,16 @@ Twino Web Server handles HTTP requests with two classes. HttpRequest class inclu
 
 ## HttpResponse
 
+**StatusCode:** Response status code.
 
+**ContentType:** Response content type such as ext/plain, application/json. This value can include charset information with ";" seperator. An example "application/json;charset=UTF-8"
+
+**ContentEncoding:** Response content encoding none, brotli, gzip or deflate. Setting this value not recommended. Twino gets supported content encodings from server options and reads client's supported content encodings from http request and chooses the encoding both side supported. If there is no supported encoding, encoding will be non. If the response is file or status code result, content encoding will set to none by twino.
+
+**SuppressContentEncoding:** If true, content encoding will be removed and plain text will send with response. Twino does this for status code and file results internally. If you want to suppress content encoding for some results, you can set this value true.
+
+**AdditionalHeaders:** If you want to send some additional header data with response, you can add these headers to this dictionary.
+
+**ResponseStream:** Response content stream. Headers are not included in.
+
+**Request:** Request object of the response
