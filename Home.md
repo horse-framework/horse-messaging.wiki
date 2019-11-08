@@ -2,7 +2,7 @@ Welcome to the twino wiki!
 
 ## Web Server
 
-[Introcuding to Twino Web Server](https://github.com/mhelvacikoylu/twino/wiki/Introcuding-to-Twino-Web-Server)
+[Introducing to Twino Web Server](https://github.com/mhelvacikoylu/twino/wiki/Introducing-to-Twino-Web-Server)
 
 [Server Options](https://github.com/mhelvacikoylu/twino/wiki/Server-Options)
 
@@ -10,7 +10,7 @@ Welcome to the twino wiki!
 
 ## WebSockets
 
-[Introcuding to Twino WebSocket Server](https://github.com/mhelvacikoylu/twino/wiki/Introcuding-to-Twino-WebSocket-Server)
+[Introducing to Twino WebSocket Server](https://github.com/mhelvacikoylu/twino/wiki/Introducing-to-Twino-WebSocket-Server)
 
 [Socket Models over WebSockets](https://github.com/mhelvacikoylu/twino/wiki/Socket-Models-over-WebSockets)
 
@@ -34,7 +34,7 @@ Welcome to the twino wiki!
 
 ## MVC
 
-[Introcuding to Twino MVC](https://github.com/mhelvacikoylu/twino/wiki/Introcuding-to-Twino-MVC)
+[Introducing to Twino MVC](https://github.com/mhelvacikoylu/twino/wiki/Introducing-to-Twino-MVC)
 
 [Creating and Managing Middlewares](https://github.com/mhelvacikoylu/twino/wiki/Creating-and-Managing-Middlewares)
 
