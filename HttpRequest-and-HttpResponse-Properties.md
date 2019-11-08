@@ -37,6 +37,8 @@ Twino Web Server handles HTTP requests with two classes. HttpRequest class inclu
 
 ## HttpResponse
 
+### HttpResponse Properties
+
 **StatusCode:** Response status code.
 
 **ContentType:** Response content type such as ext/plain, application/json. This value can include charset information with ";" seperator. An example "application/json;charset=UTF-8"
@@ -50,3 +52,15 @@ Twino Web Server handles HTTP requests with two classes. HttpRequest class inclu
 **ResponseStream:** Response content stream. Headers are not included in.
 
 **Request:** Request object of the response
+
+### HttpResponse Methods
+
+**Write(string):** Writes a string message to response stream. Message will be converted to byte array with Encoding.UTF8.GetBytes methods while writing to stream
+
+**WriteAsync(string):** Does same operation with write string but writes it asynchronously.
+
+**Write(Stream):** Writes stream to response stream. Uses Stream's CopyTo method.
+
+**WriteAsync(Stream):** Does same operation with write stream but writes it asynchronously.
+
+
