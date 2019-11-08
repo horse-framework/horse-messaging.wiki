@@ -1,6 +1,6 @@
 Twino WebSocket Server is a basic HTTP server. Because all websocket requests are HTTP requests with some additional header data. Servers accepts websocket requests with a HTTP response that has 101 Switching Protocols status code. Then, we need to start an HTTP server.
 
-### Start Compact Server
+### Start Quick Server
 
 Here is a sample basic code to start an HTTP Server for accepting only WebSocket HTTP requests:
 
