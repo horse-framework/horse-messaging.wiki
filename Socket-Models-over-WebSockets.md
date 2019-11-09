@@ -50,7 +50,9 @@ On the other side, client connects to server with websocket client and sends the
     static void InitClient()
     {
         PackageReader pm = new PackageReader();
-        pm.On<LoginResultModel>((client, model) => { Console.WriteLine($"# Login Result: {model.Success}"); });
+        pm.On<LoginResultModel>((client, model) => {
+            Console.WriteLine($"# Login Result: {model.Success}");
+        });
         TwinoClient clientSocket = new TwinoClient();
         clientSocket.Connect("127.0.0.1", 80, false);
         clientSocket.UsePackageReader(pm);
