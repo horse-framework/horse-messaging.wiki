@@ -2,9 +2,9 @@ WebSocket protocol supports string and binary data transfers. Twino supports bot
 
 In order to make everything more object based, twino provides a solution to send and receive objects via websocket tcp connection. And while sending and receiving objects, I also want to keep supporting string messaging and all others. Because of this, I added one more layer to object messaging. In this layer there are some types:
 
-**ISocketModel:** All objects MUST implement this interface for object based messaging.
-**PackageReader:** Reads string messages and checks them if they were an object-based message or not. If they are, calls the methods user defined.
-**IModelWriter:** Defines how messages will be serialized (JSON or something). Twino has default TwinoModelWriter class and serializes messages to JSON strings.
+**ISocketModel:** All objects MUST implement this interface for object based messaging.<br>
+**PackageReader:** Reads string messages and checks them if they were an object-based message or not. If they are, calls the methods user defined.<br>
+**IModelWriter:** Defines how messages will be serialized (JSON or something). Twino has default TwinoModelWriter class and serializes messages to JSON strings.<br>
 **IModelReader:** Defined how messages will be deserialized and some check messages if the message is the right object type or not without deserializing data. Twino has default TwinoModelReader class and deserialized messages from JSON strings.
 
 We will discuss object serializing and customizing all object-based messaging layer of twino in another article. But now, let's look the basic usage of object-based messaging with an example:
