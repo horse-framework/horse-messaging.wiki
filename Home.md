@@ -14,7 +14,7 @@ Welcome to the twino wiki!
 
 [Socket Models over WebSockets](https://github.com/mhelvacikoylu/twino/wiki/Socket-Models-over-WebSockets)
 
-[Customizing WebSocket Socket Models](https://github.com/mhelvacikoylu/twino/wiki/Customizing-WebSocket-Socket-Models)
+[Customizing Socket Models](https://github.com/mhelvacikoylu/twino/wiki/Customizing-Socket-Models)
 
 [Non HTTP Requests over WebSockets](https://github.com/mhelvacikoylu/twino/wiki/Non-HTTP-Requests-over-WebSockets)
 
