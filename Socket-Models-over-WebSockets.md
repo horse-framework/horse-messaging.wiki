@@ -65,3 +65,16 @@ On the other side, client connects to server with websocket client and sends the
     }
 
 Client creates it's own package reader. When login response is received from the server, Client's package reader catches the object and calls our method which includes Console.WriteLine line.
+
+## Browser Integration
+
+When you need to send and receive models from in a browser to twino server, you need to know how these models are serialized and deserialized. In browser side, you don't have TwinoClient and you should write the model serialization yourself.
+
+Assume, we have a LoginModel like first first example in this article, with propreties Type, Username and Password. In twino's known model types login equals 9001. Serialized login model seems like this:
+
+[9001,{Type:9001,Username:"foo",Password:"Pa$$w0rd!"}]
+
+An object array with two elements, first elemens is a number equals Type property value of the model. Second element it element's itself.
+
+So why?
+In some programming languages (like C#) if you deserialize whole data before you know the type, you can't cast the object to your well-known data type. And you need to know which model you should deserialize before the deserializing operation, or you must deserialize the object two times. In this model type, to find model type, you can get the string between first "[" and comma (",") and find your object type and deserialize other string to this type. In javascript side (non-type safed languages) you can deserialize whole object and get 1. index of the array. And while creating the serialized model, in all programming languages you can create object array and put two values to the array. This kind of modelling supports all programming languages somehow.
